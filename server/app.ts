@@ -5,7 +5,7 @@ import {
   MercadoPagoConfig,
   PaymentMethod,
   Preference,
-  MerchantOrder,
+  /*  MerchantOrder, */
 } from "mercadopago";
 
 const app = express();
@@ -33,13 +33,13 @@ app.post("/test-token", async (req, res) => {
     await paymentMethodService.get();
     console.log("Token test result: Everything OK!");
 
-    const pointSystem = new MerchantOrder(mpConfig);
+    /* const pointSystem = new MerchantOrder(mpConfig);
     const test = await pointSystem.create({
       body: {
         notification_url: "http://localhost:3000",
       },
     });
-    console.log(test);
+    console.log(test); */
   } catch (error) {
     console.error("Token test error:", error);
     return res.sendStatus(400);

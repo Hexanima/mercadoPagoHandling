@@ -1,0 +1,66 @@
+.container {
+  display: flex;
+  padding: 0.5rem;
+  flex-direction: column;
+  margin: auto;
+  width: 100%;
+  max-width: 768px;
+  gap: 0.5rem;
+}
+
+.errorHandling {
+  padding: 0.5rem;
+
+  .isErrored {
+    color: red;
+  }
+  .noErrors {
+    color: green;
+  }
+}
+
+.tokenInput {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  background-color: lightgray;
+  display: flex;
+  flex-direction: column;
+
+  gap: 0.5rem;
+
+  .title {
+    font-weight: bold;
+  }
+
+  .field {
+    display: flex;
+    gap: 0.5rem;
+    width: 100%;
+
+    input {
+      padding: 0.5rem;
+      border-radius: 0.5rem;
+      flex-grow: 1;
+    }
+
+    button {
+      padding: 0.5rem;
+      border-radius: 0.5rem;
+      cursor: pointer;
+    }
+  }
+}
+
+.methodOptions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.option {
+  padding: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0.5rem;
+  background-color: lightgreen;
+}
